@@ -5,7 +5,6 @@ import { redirect } from "next/navigation"
 
 import { SortOption } from "@/types/global"
 import { Header } from "@/components/ui/header.client"
-import { Footer } from "@/components/ui/footer"
 import { NewsletterDialog } from "@/components/ui/newsletter-dialog"
 import { SearchPageClient } from "@/app/q/[query]/page.client"
 import { Logo } from "@/components/ui/logo"
@@ -54,7 +53,6 @@ export default async function SearchPage(props: Props) {
           />
           <NewsletterDialog />
         </div>
-        <Footer />
       </div>
     )
   } catch (error) {
