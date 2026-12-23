@@ -1,291 +1,169 @@
-# 🚀 Welcome to 21st.dev!
+<p align="center">
+  <a href="https://21st.dev"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-dark.svg"><img src=".github/assets/logo-light.svg" height="32" alt="21st"></picture></a>
+</p>
 
-**[21st.dev](https://21st.dev)** is your go-to open-source community registry for **React UI components**! Whether you're a developer, designer, or just someone who loves building beautiful interfaces, 21st.dev is the place to **publish, discover, and install** minimal, modern, and reusable React components powered by **Tailwind CSS** and **Radix UI**.
+<p align="center">
+  <a href="https://21st.dev"><img src=".github/assets/marks.png" width="152" alt=""></a>
+</p>
 
-Inspired by the amazing [shadcn/ui](https://ui.shadcn.com/), we're here to make building UIs faster, easier, and more fun. 🎉
+<h1 align="center">Show your agent what good looks like</h1>
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/Qx4rFunHfm)
+<p align="center">
+  Find real screens, save what you like with a reason,
+  and compare what your agent makes on a canvas.
+</p>
 
----
+<p align="center">
+  <a href="https://21st.dev">Open 21st</a> ·
+  <a href="#connect-your-agent">Connect your agent</a> ·
+  <a href="https://21st.dev/docs">Docs</a> ·
+  <a href="https://21st.dev/changelog">Changelog</a> ·
+  <a href="https://x.com/i/chat/group_join/g2131617220790821258/8G9mRT8ILp">Community on X</a>
+</p>
 
-## 👥 Community
+<p>
+  <a href="https://21st.dev/ai">
+    <picture>
+      <source media="(max-width: 600px)" srcset=".github/assets/hero-phone.webp">
+      <img src=".github/assets/hero.webp" width="100%" alt="A coding agent asked to draw two directions for a launch page. It read the saved Taste, found inspiration and put both directions on a 21st canvas.">
+    </picture>
+  </a>
+</p>
 
-We're building more than just a component registry – we're building a community of developers who love creating beautiful UIs. Here's how you can get involved:
+[21st](https://21st.dev) is a library of real interfaces for people who build with coding agents. Your agent searches it, remembers what you like and shows you directions before it writes code.
 
-- **Join our [Discord](https://discord.gg/Qx4rFunHfm)** – Get help, share your work, and chat with other developers
-- **Follow us on [X/Twitter](https://x.com/serafimcloud)** – Stay updated with the latest features and components
-- **Star us on [GitHub](https://github.com/serafimcloud/21st)** – Support the project and follow our progress
-- **Share your components** – Help others by contributing your UI components
-- **Give feedback** – Your input shapes the future of 21st.dev
+## What it does
 
----
+### <a href="https://21st.dev/docs/inspiration"><img src=".github/assets/icon-inspiration.png" height="22" align="top" alt=""></a> Inspiration
 
-## 🌟 Why 21st.dev?
+Landing pages, components, videos, effects, icons and themes in one place. Search a moment, like "Send invitations". [Docs](https://21st.dev/docs/inspiration)
 
-- **Open Source & Community-Driven**: Built by developers, for developers. Everyone is welcome to contribute!
-- **Minimal & Modern**: Components are lightweight, customizable, and designed with Tailwind and Radix UI.
-- **Easy to Use**: Install any component with a single `npx shadcn` command.
-- **Multiple Demos**: Each component can have multiple demos with previews and videos.
-- **Extensible**: Add your own components, themes, and dependencies effortlessly.
-- **TypeScript First**: Full type support out of the box.
+<p>
+  <a href="https://21st.dev/docs/inspiration">
+    <picture>
+      <source media="(max-width: 600px)" srcset=".github/assets/inspiration-phone.webp">
+      <img src=".github/assets/inspiration.webp" width="100%" alt="Searching 21st for the moment “Send invitations”. One result is picked and saved to Personal Taste.">
+    </picture>
+  </a>
+</p>
 
----
+### <a href="https://21st.dev/docs/taste"><img src=".github/assets/icon-taste.png" height="22" align="top" alt=""></a> Taste
 
-## 🛠️ Publish Your Component in 1 Minute!
+Save what you like and say why. Your agent reads it before it designs. [Docs](https://21st.dev/docs/taste)
 
-Yes, you read that right—**1 minute**! 🕒  
-Publishing your React component is as easy as pie. Just head over to our [publish page](https://21st.dev) and share your creation with the world.
+<p>
+  <a href="https://21st.dev/docs/taste">
+    <picture>
+      <source media="(max-width: 600px)" srcset=".github/assets/taste-phone.webp">
+      <img src=".github/assets/taste.webp" width="100%" alt="A landing page saved to Taste with the note “Keep this calm spacing” and the reason “it reads well on a phone”.">
+    </picture>
+  </a>
+</p>
 
-### Review Process
+### <a href="https://21st.dev/docs/canvas"><img src=".github/assets/icon-iteration.png" height="22" align="top" alt=""></a> Iteration
 
-When you publish a component, it follows this journey:
+Directions side by side on a canvas. Comment on a spot, get the next version. [Docs](https://21st.dev/docs/canvas)
 
-1. **Initial State** (`on_review`) - Component is available via direct link and awaiting review
-2. **Posted State** (`posted`) - Component has passed review and is available on your profile and via direct link
-3. **Featured State** (`featured`) - Component is featured on the homepage and in public listings
+<p>
+  <a href="https://21st.dev/docs/canvas">
+    <picture>
+      <source media="(max-width: 600px)" srcset=".github/assets/iteration-phone.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset=".github/assets/iteration.webp">
+      <img src=".github/assets/iteration-loop.webp" width="100%" alt="Two directions of a launch page side by side on a canvas. A comment on the second one asks for a smaller headline, and version 2 follows.">
+    </picture>
+  </a>
+</p>
 
-I ([Serafim](https://x.com/serafimcloud)) personally review each component to ensure it meets our quality standards before featuring it.
+### <a href="https://21st.dev/design-bug-bot"><img src=".github/assets/icon-design-bug-bot.png" height="22" align="top" alt=""></a> Design Bug Bot
 
-### Quality Guidelines
+Reviews the interface code in your pull requests, scores the change and suggests the fix. Your own agent can run the reviews for free. [Turn it on](https://21st.dev/docs/design-bug-bot)
 
-To get your component featured, ensure it follows these key principles:
+<p>
+  <a href="https://21st.dev/design-bug-bot">
+    <picture>
+      <source media="(max-width: 600px)" srcset=".github/assets/design-bug-bot-phone.webp">
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/design-bug-bot-dark.webp">
+      <img src=".github/assets/design-bug-bot-light.webp" width="100%" alt="A Design Bug Bot review of a pull request: design score 90, two of three findings fixed, the third with its patch.">
+    </picture>
+  </a>
+</p>
 
-1. **Visual Quality**
-
-   - Component should be visually polished and provide real value to the community
-   - Follow modern UI/UX practices
-
-2. **Code Structure**
-
-   - Follow the shadcn/ui pattern of separating component logic from demo content
-   - Component file should contain only the reusable functionality
-   - Demo file should showcase the component through props, not hardcoded content
-
-3. **Theming**
-   - Use CSS variables from shadcn's theme system (see `globals.css`)
-   - Support both light and dark modes out of the box
-   - Use the proper color variables (e.g., `hsl(var(--background))`)
-
-Remember: Quality over quantity! We prioritize well-crafted, reusable components that follow these guidelines.
-
-### File Structure:
-
-```
-your-component/                # How to organize your files
-├── code.tsx                  # Main component
-├── tailwind.config.js        # Optional Tailwind config
-├── globals.css              # Optional global styles
-└── demos/                    # Each component can have multiple demos
-    ├── default/             # Primary demo (required)
-    │   ├── code.demo.tsx    # Demo implementation
-    │   ├── preview.png      # Static preview image
-    │   └── video.mp4        # Optional demo video
-    └── advanced/            # Additional demos (optional)
-        ├── code.demo.tsx
-        ├── preview.png
-        └── video.mp4
-
-# Files are stored in Cloudflare R2 under:
-# components-code/{user_id}/{component_slug}/...
-```
-
-### What We Support:
-
-- **Pure React Components** – Build with React, no fuss.
-- **Next.js Client Components** – We've got you covered (server-side rendering coming soon!).
-- **TypeScript** – Because type safety is ❤️.
-- **Tailwind Themes** – Customize to your heart's content.
-- **Global CSS Styles** – Add your own flair.
-- **Radix UI** – Accessible and unstyled primitives.
-- **Any npm Dependencies** – Thanks to [Sandpack](https://sandpack.codesandbox.io/).
-- **Internal Dependencies** – Use any component from our registry as a dependency.
-- **Multiple Demos** – Showcase different use cases and variations.
-- **Preview Images & Videos** – Make your component shine.
-
-**Pro Tip**: We encourage TypeScript components. JavaScript is cool too, but untested for now. 😉
-
----
-
-## ⚡ Install a Component in Seconds!
-
-Found a component you love on [21st.dev](https://21st.dev)? Installing it is a breeze. Just copy the `npx shadcn` command and run it in your project's root folder.
-
-For example, to install the `shadcn/ui/accordion` component, run:
+## Connect your agent
 
 ```bash
-npx shadcn@latest add "https://21st.dev/r/shadcn/accordion"
+npx -y @21st-dev/cli@latest setup
 ```
 
-This command will:
+One command connects Claude Code, Codex, Cursor and VS Code, and signs you in once in the browser. It needs Node 18 or newer.
 
-- Create all necessary files for the component and its dependencies.
-- Extend your Tailwind theme automatically.
-- Set up any required global styles.
+<p>
+  <a href="https://github.com/21st-dev/claude-code-plugin"><img src=".github/assets/agent-claude-code.svg" height="28" alt="Claude Code"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/21st-dev/codex-plugin"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/agent-codex-dark.svg"><img src=".github/assets/agent-codex-light.svg" height="28" alt="Codex"></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://cursor.com/marketplace"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/agent-cursor-dark.svg"><img src=".github/assets/agent-cursor-light.svg" height="28" alt="Cursor"></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://21st.dev/docs/connect"><img src=".github/assets/agent-vscode.svg" height="28" alt="VS Code"></a>
+</p>
 
-**Why use the command?**  
-While you can copy-paste code directly from the website, using `npx shadcn` ensures you get all the files and dependencies without missing a beat. It's the recommended way to go! 🚀
+Restart your agent, then ask in your own words:
 
----
+- "Find a pricing section with a yearly switch"
+- "Draw two directions for our launch page"
+- "Check my last commit for UI bugs"
 
-## 🏗 Architecture
+If something does not work, `npx -y @21st-dev/cli@latest doctor` says what is wrong and how to fix it.
 
-The project uses a modern stack:
+### Or install a plugin
 
-- **Frontend**: Next.js 14
-- **Database**: Supabase for metadata and user data
-- **Authentication**: Clerk
-- **File Storage**: Cloudflare R2
-- **Analytics**: Amplitude
+Each one brings the 21st MCP server and its skills. Taste and canvases come with the command above.
 
----
+| Agent | Install |
+| --- | --- |
+| Claude Code | `/plugin marketplace add 21st-dev/claude-code-plugin`<br>`/plugin install 21st@21st` |
+| Codex | `codex plugin marketplace add 21st-dev/codex-plugin`<br>`codex plugin add 21st@21st` |
+| Cursor | "21st" in the [Cursor Marketplace](https://cursor.com/marketplace) |
+| OpenCode | `opencode plugin add github:21st-dev/opencode-21st` |
+| Any agent with skills | `npx skills add 21st-dev/skill` |
 
-## 🛠️ Contributing to 21st.dev
+Any other MCP client works with the address `https://21st.dev/api/mcp`.
 
-We're thrilled you want to contribute! Whether you're a seasoned developer or just starting out, there's a place for you here. Let's get you set up:
+## Install a component
 
-### 🛠️ Prerequisites
+Every component on 21st has its React source and a prompt for your agent. [Browse them](https://21st.dev/community/components), or add one from the terminal:
 
-Before diving in, make sure you have:
+```bash
+npx @21st-dev/cli login
+npx @21st-dev/cli add shadcn/accordion
+```
 
-- A **Supabase** account
-- A **Clerk** account
-- A **Cloudflare R2** account
+Files, dependencies and theme variables land in your project like any other shadcn component. Search is free. Opening a component's code uses an unlock: Starter has 2 a day, Professional has no limit. [Plans](https://21st.dev/pricing)
 
-### 🚀 Setup Guide
+## Publish yours
 
-1. **Fork & Clone**: Fork the repository and clone it locally. We recommend using [Cursor](https://cursor.com) if you're non-technical.
+Ask your agent: "Publish this component to 21st". Or do it from the terminal:
 
-2. **Install Dependencies**: We're big fans of `pnpm`! Run:
+```bash
+npx @21st-dev/cli publish ./button.tsx --description "A button with three sizes"
+```
 
-   ```bash
-   pnpm install
-   ```
+It makes a draft for review. The [publishing guide](https://help.21st.dev/cli/publish) has every option.
 
-3. **Environment Setup**: Create a `.env.local` in `apps/web` with:
+## About the code in this repository
 
-   ```
-   # Supabase
-   NEXT_PUBLIC_SUPABASE_URL=https://*****
-   NEXT_PUBLIC_SUPABASE_KEY=*****
-   SUPABASE_SERVICE_ROLE_KEY=*****
+This is the open source version of 21st from the first half of 2025, built with Next.js, Supabase, Clerk and Cloudflare R2. The site has moved on since then, so the code here does not match what you see on 21st.dev. It stays here under the [MIT license](./LICENSE).
 
-   # Clerk
-   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=*****
-   CLERK_SECRET_KEY=*****
-   CLERK_WEBHOOK_SECRET=*****
+## More open repositories
 
-   # Cloudflare R2
-   NEXT_PUBLIC_CDN_URL=https://*****
-   R2_ACCESS_KEY_ID=*****
-   R2_SECRET_ACCESS_KEY=*****
-   NEXT_PUBLIC_R2_ENDPOINT=https://*****
+- [cli](https://github.com/21st-dev/cli): how to use 21st from the terminal
+- [magic-mcp](https://github.com/21st-dev/magic-mcp): the 21st MCP server for your editor, formerly Magic MCP
+- [claude-code-plugin](https://github.com/21st-dev/claude-code-plugin), [codex-plugin](https://github.com/21st-dev/codex-plugin), [opencode-21st](https://github.com/21st-dev/opencode-21st): plugins
+- [skill](https://github.com/21st-dev/skill): skills for any agent
+- [agent-elements](https://github.com/21st-dev/agent-elements): React components for agent chats
+- [copy-bench](https://github.com/21st-dev/copy-bench): can a model rebuild a moving component from a recording?
 
-   # Other
-   NEXT_PUBLIC_APP_URL=https://21st.dev
-   NEXT_PUBLIC_AMPLITUDE_API_KEY=*****
-   ```
+## Help
 
-4. **Start Development**:
+Something is broken or missing? Write to [support](https://21st.dev/mcp/support) or open an issue here.
 
-   ```bash
-   pnpm dev
-   ```
-
-5. **Open a PR**: Once you're done, open a PR to the `main` branch. We can't wait to see what you've built! 🎉
-
----
-
-## 👥 Team
-
-The project was developed by [@serafimcloud](https://x.com/serafimcloud), with significant contributions from [@daniel_dhawan](https://x.com/daniel_dhawan) and [@garrrikkotua](https://x.com/garrrikkotua).
-
----
-
-## 🙏 Acknowledgments
-
-This project wouldn't be possible without the incredible work of:
-
-- [shadcn/ui](https://ui.shadcn.com/)
-- [Tailwind CSS](https://tailwindui.com/)
-- [Sandpack by CodeSandbox](https://sandpack.codesandbox.io/)
-- [Supabase](https://supabase.com)
-- [Vercel](https://vercel.com)
-- [Clerk](https://clerk.com)
-- [Cloudflare](https://cloudflare.com)
-- [Cursor](https://cursor.com)
-- [Claude 3.5 Sonnet by Anthropic](https://anthropic.com/)
-- [MagicUI](https://magicui.design)
-
-And, of course, **YOU**—our amazing open-source contributors! ❤️
-
----
-
-## 🚀 Let's Build the Future Together!
-
-Ready to dive in? Start exploring, publishing, and contributing today. Let's make 21st.dev the best place for React UI components on the web. Happy coding! 🎉
-
-## 📋 Component Guidelines
-
-We maintain high quality standards for components that appear on the homepage and in public listings. While all published components are immediately available via direct links, they go through a review process before being featured publicly.
-
-### Review Process
-
-When you publish a component, it follows this journey:
-
-1. **Initial State** (`on_review`) - Component is available via direct link and awaiting review
-2. **Posted State** (`posted`) - Component has passed review and is available on your profile and via direct link
-3. **Featured State** (`featured`) - Component is featured on the homepage and in public listings
-
-I ([Serafim](https://x.com/serafimcloud)) personally review each component to ensure it meets our quality standards before featuring it. This helps maintain a high-quality collection of components that truly benefit the community.
-
-### Quality Standards
-
-To ensure your component gets featured, follow these guidelines:
-
-1. **Visual Design**
-
-   - Component should be visually polished and provide value to the community
-   - Follow modern UI/UX practices
-   - Support both light and dark themes
-   - Use consistent spacing and sizing
-
-2. **Code Structure**
-
-   - Follow the shadcn/ui pattern of separating component logic from demo content
-   - Component file should contain only the reusable functionality
-   - Demo file should showcase the component with realistic content
-   - Use props for customization and content injection
-
-3. **Theming**
-
-   - Use CSS variables from shadcn's theme system (see `globals.css`)
-   - Support both light and dark modes out of the box
-   - Use `hsl` variables for colors (e.g., `hsl(var(--background))`)
-   - Follow the naming convention for CSS variables
-
-4. **Accessibility**
-
-   - Include proper ARIA attributes
-   - Support keyboard navigation
-   - Maintain sufficient color contrast
-   - Test with screen readers
-
-5. **Documentation**
-
-   - Provide clear prop documentation
-   - Include usage examples
-   - Document any required dependencies
-   - Add helpful comments for complex logic
-
-6. **Best Practices**
-   - Keep components focused and single-purpose
-   - Minimize external dependencies
-   - Ensure responsive behavior
-   - Follow TypeScript best practices
-   - Include meaningful default props
-
-Remember: Quality over quantity! We'd rather have fewer, well-crafted components than many that don't meet our standards.
-
----
-
-21st Labs Inc.
+Made by [Serafim](https://x.com/serafim) and the 21st team, with thanks to everyone who has published a component.
