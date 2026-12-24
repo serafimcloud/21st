@@ -6,7 +6,7 @@
   <a href="https://21st.dev"><img src=".github/assets/marks.png" width="152" alt=""></a>
 </p>
 
-<h1 align="center">Show your agent what good looks like</h1>
+<h1 align="center">Give your agent taste</h1>
 
 <p align="center">
   Find real screens, save what you like with a reason,
